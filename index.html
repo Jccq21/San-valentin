@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Marck+Script&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>San Valentin</title>
+</head>
+<body>
+    <audio 
+    id="id-audio" loop>
+        <source src="A tres cuadras del destino-2.mp3" type="audio/mpeg">
+    ></audio>
+    <h1>¡Feliz San Valentin! ❤️</h1>
+    <div class="contenedor">
+        <div class="envoltura-sobre" id="sobre">
+            <div class="sobre">
+                <div class="carta">
+                    <div class="contenido">
+                        <strong>Mi Amor...</strong>
+                        <p>
+                            Hoy intenté hacer algo especial para ti.  
+                            Escribí este código con mucho amor, paciencia y probablemente más errores que aciertos 😅  
+
+                            Porque si algo tengo claro es que, aunque no entienda todos los lenguajes,  
+                            sí entiendo perfectamente lo que siento por ti.
+
+                            Y eso no necesita depuración.
+
+                            Dicen que el corazón tiene su propio ritmo…  
+                            pero el mío pierde la sincronía cada vez que sonríes.
+                            No es taquicardia, es simplemente que tú eres mi estímulo favorito 🫀
+
+                            Gracias por ser esa mujer increíble que combina belleza, inteligencia y carácter con una naturalidad que me desarma.  
+                            Eres estabilidad y aventura al mismo tiempo… el equilibrio perfecto entre razón y emoción.  
+
+                            Si este código funciona, es porque lo escribí pensando en tu sonrisa.  
+                            Y si no funciona… prometo reiniciarlo las veces que sea necesario, pero nunca rendirme contigo ❤️  
+
+                            <br><br>
+
+                            <strong>Feliz día, mi amor.</strong>  
+                            <br>
+                            Firmado:  
+                            <br>
+                            El médico que estudia el corazón…  
+                            pero que perdió el suyo contigo 💻🫀❤️  
+
+                            </p>
+
+                            <p class="pd">
+                            PD: Si esta carta fuera un programa, su salida sería:
+                            <br>
+                            <code>"Eres lo mejor que me ha pasado"</code>
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="corazon"></div>
+            <div class="solapa-derecha"></div>
+            <div class="solapa-izquierda"></div>
+        </div>
+    </div>
+    <script src="scrips.js">
+    </script>
+    <script>
+     const sobre=document.getElementById("sobre");
+     const musica=document.getElementById("musica");
+
+     sobre.addEventListener("click", function() {
+        musica.volumen = 0.5;
+        musica.play();
+        }, {once:true});
+    </script>
+</body>
+</html>
